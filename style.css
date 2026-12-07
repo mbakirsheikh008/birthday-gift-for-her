@@ -1,0 +1,962 @@
+```css
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f7;
+    color: #6b3038;
+    overflow-x: hidden;
+}
+
+
+/* ========================= */
+/* PAGE SYSTEM */
+/* ========================= */
+
+.page {
+    display: none;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.page.active {
+    display: flex;
+    animation: pageShow 0.7s ease;
+}
+
+@keyframes pageShow {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ========================= */
+/* FLOATING HEARTS */
+/* ========================= */
+
+.floating-heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 20px;
+    opacity: 0.5;
+    animation: floatHeart 7s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart-one {
+    left: 10%;
+    animation-delay: 1s;
+}
+
+.heart-two {
+    left: 30%;
+    animation-delay: 4s;
+}
+
+.heart-three {
+    left: 60%;
+    animation-delay: 2s;
+}
+
+.heart-four {
+    left: 85%;
+    animation-delay: 5s;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* ========================= */
+/* MAIN CARD */
+/* ========================= */
+
+.card {
+    width: 100%;
+    max-width: 850px;
+    min-height: 600px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 30px;
+    padding: 50px 35px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(150, 80, 90, 0.15);
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: #ffe1e7;
+    border-radius: 50%;
+    top: -130px;
+    left: -100px;
+    opacity: 0.5;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #ffe8ed;
+    border-radius: 50%;
+    bottom: -100px;
+    right: -80px;
+    opacity: 0.5;
+}
+
+
+/* ========================= */
+/* HEADINGS */
+/* ========================= */
+
+h1 {
+    color: #96333c;
+    font-size: 45px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 3;
+}
+
+h2 {
+    color: #96333c;
+    font-size: 32px;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 3;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    position: relative;
+    z-index: 3;
+}
+
+
+/* ========================= */
+/* CHARACTER */
+/* ========================= */
+
+.character {
+    font-size: 110px;
+    margin: 25px 0;
+    animation: cuteBounce 2s infinite ease-in-out;
+    position: relative;
+    z-index: 3;
+}
+
+@keyframes cuteBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* ========================= */
+/* PASSWORD */
+/* ========================= */
+
+.password-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #a94450;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.dot.filled {
+    background: #a94450;
+    transform: scale(1.15);
+}
+
+
+/* ========================= */
+/* KEYPAD */
+/* ========================= */
+
+.keypad {
+    width: 270px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    position: relative;
+    z-index: 3;
+}
+
+.key {
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #8f3540;
+    font-size: 20px;
+    box-shadow: 0 5px 15px rgba(120, 60, 70, 0.15);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.key:hover {
+    background: #ffe1e7;
+    transform: translateY(-3px);
+}
+
+.key:active {
+    transform: scale(0.9);
+}
+
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.btn {
+    border: none;
+    padding: 14px 35px;
+    border-radius: 30px;
+    background: #b64752;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+    position: relative;
+    z-index: 4;
+}
+
+.btn:hover {
+    background: #8f303a;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(140, 50, 60, 0.2);
+}
+
+.yes {
+    background: #6e9d70;
+}
+
+.yes:hover {
+    background: #527d55;
+}
+
+.no {
+    background: #c65a62;
+}
+
+
+/* ========================= */
+/* BIRTHDAY WISH */
+/* ========================= */
+
+.wish-box {
+    background: #fff5f7;
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: left;
+    position: relative;
+    z-index: 3;
+}
+
+.wish-box p {
+    font-size: 17px;
+}
+
+
+/* ========================= */
+/* WILL YOU BE MINE */
+/* ========================= */
+
+.mine-card {
+    max-width: 900px;
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mine-title {
+    font-size: 52px;
+    color: #96333c;
+    letter-spacing: 2px;
+    animation: titleFloat 3s infinite ease-in-out;
+}
+
+@keyframes titleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+.mine-subtitle {
+    color: #a85a62;
+    margin-bottom: 25px;
+}
+
+
+/* ========================= */
+/* HEART GROUP */
+/* ========================= */
+
+.heart-group {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px auto 35px;
+}
+
+.side-heart {
+    width: 180px;
+    height: 210px;
+    background: #ffe1e7;
+    border-radius: 50% 50% 45% 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transform: rotate(-8deg);
+    box-shadow: 0 10px 25px rgba(150, 70, 80, 0.15);
+    transition: 0.4s;
+}
+
+.side-heart:hover {
+    transform: rotate(-8deg) scale(1.05);
+}
+
+.side-heart.right {
+    transform: rotate(8deg);
+}
+
+.side-heart.right:hover {
+    transform: rotate(8deg) scale(1.05);
+}
+
+
+/* ========================= */
+/* SIDE HEART PHOTOS */
+/* ========================= */
+
+.couple-photo {
+    width: 125px;
+    height: 145px;
+    border-radius: 25px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border: 5px solid white;
+}
+
+.couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ========================= */
+/* CENTER HEART */
+/* ========================= */
+
+.center-heart {
+    width: 150px;
+    height: 150px;
+    background: #d95562;
+    position: relative;
+    transform: rotate(-45deg);
+    margin: 20px;
+    animation: heartbeat 1.5s infinite;
+    box-shadow: 0 10px 30px rgba(180, 60, 70, 0.25);
+}
+
+.center-heart::before,
+.center-heart::after {
+    content: "";
+    width: 150px;
+    height: 150px;
+    background: #d95562;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.center-heart::before {
+    top: -75px;
+    left: 0;
+}
+
+.center-heart::after {
+    left: 75px;
+    top: 0;
+}
+
+
+/* ========================= */
+/* CENTER HEART IMAGE */
+/* ========================= */
+.heart-content {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+
+    top: 0;
+    left: 0;
+
+    z-index: 5;
+    overflow: hidden;
+
+    transform: rotate(45deg);
+
+    clip-path: polygon(
+        50% 95%,
+        5% 48%,
+        5% 28%,
+        15% 12%,
+        30% 5%,
+        50% 22%,
+        70% 5%,
+        85% 12%,
+        95% 28%,
+        95% 48%
+    );
+}.heart-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 0;
+    transform: rotate(-45deg);
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: rotate(-45deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(-45deg) scale(1.08);
+    }
+
+}
+
+
+/* ========================= */
+/* ANSWER BUTTONS */
+/* ========================= */
+
+.answer-buttons {
+    margin-top: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+
+/* ========================= */
+/* CELEBRATION POPUP */
+/* ========================= */
+
+.celebration-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 220, 228, 0.65);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+    animation: overlayShow 0.4s ease;
+}
+
+.celebration-box {
+    width: 90%;
+    max-width: 450px;
+    background: white;
+    padding: 45px 30px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(130, 50, 70, 0.25);
+    position: relative;
+    overflow: hidden;
+    animation: celebrationPop 0.7s ease;
+}
+
+.celebration-box h2 {
+    color: #d95562;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.celebration-box p {
+    color: #8f4a54;
+    font-size: 18px;
+}
+
+.celebration-main {
+    font-size: 38px;
+    font-weight: bold;
+    color: #d95562;
+    animation: celebrationBounce 0.8s infinite alternate;
+}
+
+
+/* ========================= */
+/* POPUP KISSES / HEARTS */
+/* ========================= */
+
+.kiss {
+    position: absolute;
+    font-size: 28px;
+    animation: kissFloat 3s linear infinite;
+    pointer-events: none;
+}
+
+.kiss-one {
+    left: 10%;
+    bottom: -40px;
+    animation-delay: 0s;
+}
+
+.kiss-two {
+    left: 35%;
+    bottom: -40px;
+    animation-delay: 0.8s;
+}
+
+.kiss-three {
+    left: 65%;
+    bottom: -40px;
+    animation-delay: 1.4s;
+}
+
+.kiss-four {
+    left: 85%;
+    bottom: -40px;
+    animation-delay: 2s;
+}
+
+.kiss-five {
+    left: 50%;
+    bottom: -40px;
+    animation-delay: 2.5s;
+}
+
+@keyframes kissFloat {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-430px) rotate(25deg);
+        opacity: 0;
+    }
+
+}
+
+@keyframes celebrationPop {
+
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+@keyframes overlayShow {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes celebrationBounce {
+
+    from {
+        transform: translateY(0) scale(1);
+    }
+
+    to {
+        transform: translateY(-12px) scale(1.08);
+    }
+
+}
+
+
+/* ================================================= */
+/* MOST BEAUTIFUL MOMENTS PAGE */
+/* ================================================= */
+
+.moments-card {
+    max-width: 1050px;
+    min-height: auto;
+    padding: 40px 30px;
+    margin: 20px 0;
+}
+
+.moments-title {
+    font-size: 42px;
+    color: #96333c;
+    margin-bottom: 8px;
+}
+
+.moments-subtitle {
+    color: #a85a62;
+    margin-bottom: 30px;
+}
+
+
+/* ========================= */
+/* 4 x 4 PHOTO GRID */
+/* ========================= */
+
+.photo-grid {
+    width: 100%;
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 16px;
+
+    position: relative;
+    z-index: 3;
+}
+
+
+/* ========================= */
+/* PHOTO BOX */
+/* ========================= */
+
+.moment-photo {
+    width: 100%;
+    height: 170px;
+
+    background: #ffe1e7;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    border: 4px solid white;
+
+    box-shadow:
+        0 7px 18px rgba(150, 70, 80, 0.15);
+
+    transition: all 0.3s ease;
+
+    position: relative;
+}
+
+
+/* IMAGE */
+
+.moment-photo img,
+.moment-photo video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transition: transform 0.4s ease;
+}
+
+.moment-photo video {
+    background: #f3dfe4;
+}
+
+
+/* HOVER */
+
+.moment-photo:hover {
+    transform: translateY(-7px) scale(1.03);
+
+    box-shadow:
+        0 12px 25px rgba(150, 70, 80, 0.25);
+}
+
+.moment-photo:hover img,
+.moment-photo:hover video {
+    transform: scale(1.08);
+}
+
+
+/* ========================= */
+/* BOTTOM TEXT */
+/* ========================= */
+
+.bottom-love {
+    margin-top: 25px;
+    color: #96333c;
+    font-size: 16px;
+}
+
+/* ========================= */
+/* MISSING PHOTO FALLBACK */
+/* ========================= */
+
+.moment-photo.missing-photo::after {
+    content: "Add your photo 📸";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #96333c;
+    font-size: 16px;
+    background: #ffe1e7;
+}
+
+.moment-photo.missing-photo img {
+    display: none;
+}
+
+
+/* ================================================= */
+/* RESPONSIVE DESIGN */
+/* ================================================= */
+
+@media screen and (max-width: 700px) {
+
+    .card {
+        padding: 35px 20px;
+        min-height: 560px;
+    }
+
+
+    h1 {
+        font-size: 34px;
+    }
+
+
+    h2 {
+        font-size: 27px;
+    }
+
+
+    .character {
+        font-size: 80px;
+    }
+
+
+    /* MINE PAGE */
+
+    .mine-title {
+        font-size: 35px;
+    }
+
+
+    .heart-group {
+        gap: 5px;
+    }
+
+
+    .side-heart {
+        width: 105px;
+        height: 140px;
+    }
+
+
+    .couple-photo {
+        width: 75px;
+        height: 95px;
+    }
+
+
+    .center-heart {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    .center-heart::before,
+    .center-heart::after {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    .center-heart::before {
+        top: -50px;
+    }
+
+
+    .center-heart::after {
+        left: 50px;
+    }
+
+
+    .heart-content {
+        width: 95px;
+        height: 95px;
+    }
+
+
+    /* POPUP */
+
+    .celebration-box {
+        padding: 35px 20px;
+    }
+
+
+    .celebration-main {
+        font-size: 30px;
+    }
+
+
+    /* MOMENTS */
+
+    .moments-card {
+        padding: 30px 15px;
+    }
+
+
+    .moments-title {
+        font-size: 30px;
+    }
+
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+
+    .moment-photo {
+        height: 150px;
+        border-radius: 15px;
+    }
+
+}
+
+
+/* ================================================= */
+/* VERY SMALL MOBILE */
+/* ================================================= */
+
+@media screen and (max-width: 400px) {
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+
+    .moment-photo {
+        height: 100px;
+    }
+
+
+    .moments-title {
+        font-size: 26px;
+    }
+
+
+    .mine-title {
+        font-size: 29px;
+    }
+
+}
+```

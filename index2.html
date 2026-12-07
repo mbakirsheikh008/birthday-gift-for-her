@@ -1,0 +1,588 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Something Special For You ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ========================= -->
+<!-- FLOATING HEARTS -->
+<!-- ========================= -->
+
+<div class="floating-heart heart-one">💗</div>
+<div class="floating-heart heart-two">♡</div>
+<div class="floating-heart heart-three">💞</div>
+<div class="floating-heart heart-four">💗</div>
+
+
+<!-- ========================= -->
+<!-- PASSWORD PAGE -->
+<!-- ========================= -->
+
+<section class="page active" id="passwordPage">
+
+    <div class="card">
+
+        <h2>Enter a password 💌</h2>
+
+        <p>
+            Only someone special knows this...
+        </p>
+
+        <div class="character">
+            🫶🏻
+        </div>
+
+        <div class="password-dots">
+
+            <div class="dot" id="dot1"></div>
+            <div class="dot" id="dot2"></div>
+            <div class="dot" id="dot3"></div>
+            <div class="dot" id="dot4"></div>
+
+        </div>
+
+
+        <div class="keypad">
+
+            <button class="key" onclick="addNumber('1')">1</button>
+            <button class="key" onclick="addNumber('2')">2</button>
+            <button class="key" onclick="addNumber('3')">3</button>
+
+            <button class="key" onclick="addNumber('4')">4</button>
+            <button class="key" onclick="addNumber('5')">5</button>
+            <button class="key" onclick="addNumber('6')">6</button>
+
+            <button class="key" onclick="addNumber('7')">7</button>
+            <button class="key" onclick="addNumber('8')">8</button>
+            <button class="key" onclick="addNumber('9')">9</button>
+
+            <button class="key" onclick="clearPassword()">⌫</button>
+            <button class="key" onclick="addNumber('0')">0</button>
+
+            <button class="key" onclick="checkPassword()">✓</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- WRONG PASSWORD PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="wrongPage">
+
+    <div class="card">
+
+        <h1>WRONG PASS 😭</h1>
+
+        <div class="character">
+            😭🐱
+        </div>
+
+        <p>
+            Oops! You got it wrong... 😭
+            <br>
+            Try again, I know you can do it.
+        </p>
+
+        <button class="btn" onclick="showPage('passwordPage')">
+            TRY AGAIN 🔄
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- WHY PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="whyPage">
+
+    <div class="card">
+
+        <h1>Why did u click? 👀</h1>
+
+        <div class="character">
+            🤗💗🙈
+        </div>
+
+        <p>
+            Hmm... you were curious, weren't you? 👀
+            <br>
+            Since you clicked it...
+            <br>
+            I have something special for you. ❤️
+        </p>
+
+        <button class="btn" onclick="showPage('specialPage')">
+            👀 again click💗
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- SPECIAL PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="specialPage">
+
+    <div class="card">
+
+        <h1>I made something special 💌</h1>
+
+        <div class="character">
+            ✨💋🥹
+        </div>
+
+        <p>
+            It's not something expensive...
+            <br>
+            It's just something made with love. ❤️
+        </p>
+
+        <button class="btn" onclick="showPage('questionPage')">
+            CLICK ME 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- QUESTION PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="questionPage">
+
+    <div class="card">
+
+        <h1>Will you accept it? 🥺</h1>
+
+        <div class="character">
+            💐❤️🫀
+        </div>
+
+        <p>
+            Think carefully...
+            <br>
+            Your answer is very important. 💗
+        </p>
+
+        <button class="btn yes" onclick="showPage('wishPage')">
+            YES ❤️
+        </button>
+
+        <button class="btn no" onclick="moveNo(this)">
+            NO 😭
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- BIRTHDAY WISH PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="wishPage">
+
+    <div class="card">
+
+        <h1>MY WISH FOR U 🎂</h1>
+
+        <div class="character">
+            🐣🎂🫂
+        </div>
+
+
+        <div class="wish-box">
+
+            <p>
+
+                Happiest Birthday Baby 💗
+
+                You are not just someone special to me,
+                you are one of the most beautiful parts of my life.
+                🥺❤️✨
+
+                Your smile has a magical way of making even
+                my worst days feel a little better. 🌸💗
+
+                Having you around makes ordinary moments
+                feel a little more special. 🫶🏻💕
+
+                <br><br>
+
+                I may not always find the perfect words to tell you
+                how much you mean to me, but I hope you can feel it
+                in all the little things I do. 🥹💞
+
+                On your special day, I just want you to know that
+                you deserve all the happiness, love, and beautiful
+                moments in the world. 🎂🌷✨
+
+                <br><br>
+
+                Happiest Birthday, Baby! 🎂❤️🥳
+
+                May your smile always stay this beautiful,
+                your heart always stay this happy,
+                and may all your little wishes come true.
+                🌹💗✨
+
+                And I hope this little surprise makes you smile...
+                just like you always make me smile.
+                🥺❤️‍🩹🌙
+
+            </p>
+
+        </div>
+
+
+        <button class="btn" onclick="showPage('minePage')">
+            ONE MORE THING 💌
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- WILL YOU BE MINE PAGE -->
+<!-- ========================= -->
+
+<section class="page" id="minePage">
+
+    <div class="card mine-card">
+
+        <h1 class="mine-title">
+            WILL YOU BE MINE? 🫴🏻💍
+        </h1>
+
+
+        <p class="mine-subtitle">
+            I have one last question for you... 🥺
+        </p>
+
+
+        <!-- THREE HEARTS -->
+
+        <div class="heart-group">
+
+
+            <!-- LEFT HEART -->
+
+            <div class="side-heart">
+
+                <div class="couple-photo">
+
+                    <img
+                        src="IMG-20260809-WA0092.jpg"
+                        alt="Our Moment"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- CENTER HEART -->
+
+            <div class="center-heart">
+
+                <div class="heart-content">
+
+                    <img
+                        src="IMG-20260814-WA0084.jpg"
+                        alt="Our Moment"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT HEART -->
+
+            <div class="side-heart right">
+
+                <div class="couple-photo">
+
+                    <img
+                        src="4f4bccbc-c38f-41e6-80af-7cb4bfea95ab.png"
+                        alt="Our Moment"
+                    >
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <p>
+            You make ordinary moments feel special. 💗
+        </p>
+
+
+        <!-- ANSWER BUTTONS -->
+
+        <div class="answer-buttons">
+
+            <button
+                class="btn yes"
+                onclick="showCelebration()"
+            >
+                YES ❤️
+            </button>
+
+
+            <button
+                class="btn no"
+                onclick="moveNo(this)"
+            >
+                NO 😭
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- YES CELEBRATION POPUP -->
+<!-- ========================= -->
+
+<div
+    class="celebration-overlay"
+    id="celebrationOverlay"
+    style="display: none;"
+>
+
+
+    <div class="celebration-box">
+
+        <div class="celebration-main">
+
+            YES, I KNEW IT! 🥹❤️
+
+        </div>
+
+
+        <p>
+            You just made my heart the happiest. 💗
+            <br>
+            I knew you would say YES! 😭💕
+        </p>
+
+
+        <!-- FLOATING KISSES -->
+
+        <div class="kiss kiss-one">💋</div>
+        <div class="kiss kiss-two">💗</div>
+        <div class="kiss kiss-three">💋</div>
+        <div class="kiss kiss-four">💕</div>
+        <div class="kiss kiss-five">💋</div>
+
+
+        <!-- GO TO MOMENTS PAGE -->
+
+        <button
+            class="btn"
+            onclick="showMoments()"
+        >
+            SEE OUR MOMENTS 📸🫂
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ========================= -->
+<!-- MOST BEAUTIFUL MOMENTS -->
+<!-- ========================= -->
+
+<section class="page" id="momentsPage">
+
+    <div class="card moments-card">
+
+
+        <h1 class="moments-title">
+            THE MOST BEAUTIFUL MOMENTS 🥹🫶🏻
+        </h1>
+
+
+        <p class="moments-subtitle">
+            Every picture has a little story... ❤️
+        </p>
+
+
+        <!-- 4 x 4 PHOTO GRID -->
+
+        <div class="photo-grid">
+
+
+            <!-- ROW 1 -->
+
+            <div class="moment-photo">
+                <img src="IMG-20260814-WA0082[1].jpg" alt="Beautiful Moment 1">
+            </div>
+
+            <div class="moment-photo">
+                <img src="IMG-20260814-WA0094[1].jpg" alt="Beautiful Moment 2">
+            </div>
+
+            <div class="moment-photo">
+                <img src="IMG-20260814-WA0087[1].jpg" alt="Beautiful Moment 3">
+            </div>
+
+            <div class="moment-photo">
+                 <img src="IMG-20260809-WA0092.jpg" alt="Beautiful Moment 3">
+            </div>
+
+
+            <!-- ROW 2 -->
+
+            <div class="moment-photo">
+                <img src="IMG-20260814-WA0076[1].jpg" alt="Beautiful Moment 5" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="IMG-20260814-WA0084.jpg" alt="Beautiful Moment 6" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="IMG-20260802-WA0052[1].jpg" alt="Beautiful Moment 7" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="IMG-20260803-WA0105.jpg" alt="Beautiful Moment 8" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+
+            <!-- ROW 3 -->
+
+            <div class="moment-photo">
+                <img src="4f4bccbc-c38f-41e6-80af-7cb4bfea95ab.png" alt="Beautiful Moment 9" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-14 at 1.48.03 AM.jpg" alt="Beautiful Moment 10" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-15 at 12.35.16 AM (1).jpeg" alt="Beautiful Moment 11" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-18 at 2.05.46 AM.jpeg" alt="Beautiful Moment 12" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+
+            <!-- ROW 4 -->
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-18 at 2.05.46 AM.jpeg" alt="Beautiful Moment 13" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-15 at 12.35.17 AM (2).jpeg" alt="Beautiful Moment 14" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-15 at 12.35.16 AM.jpeg" alt="Beautiful Moment 15" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+            <div class="moment-photo">
+                <img src="WhatsApp Image 2026-11-15 at 12.35.16 AM (2).jpeg" alt="Beautiful Moment 16" onerror="this.parentElement.classList.add('missing-photo');">
+            </div>
+
+
+        </div>
+
+
+        <p class="bottom-love">
+            Made with love, just for you ❤️🫂
+        </p>
+<button class="btn" onclick="showPage('passwordPage')">
+    TRY AGAIN 🔄
+</button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================= -->
+<!-- JAVASCRIPT -->
+<!-- ========================= -->
+
+<script src="script.js"></script>
+
+
+<script>
+
+    /* YES BUTTON */
+
+    function showCelebration() {
+
+        document.getElementById("celebrationOverlay").style.display = "flex";
+
+    }
+
+
+    /* SEE OUR MOMENTS BUTTON */
+
+    function showMoments() {
+
+        document.getElementById("celebrationOverlay").style.display = "none";
+
+        showPage("momentsPage");
+
+    }
+
+</script>
+
+
+</body>
+
+</html>
+
